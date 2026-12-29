@@ -30,27 +30,37 @@
 <body>
 <main>
   <h1>暖声书架 隐私政策</h1>
-  <p class="meta">生效日期：2026 年 12 月 3 日　·　适用于 iOS App「暖声书架」（Warmshelf）</p>
+  <p class="meta">生效日期：2026 年 12 月 29 日　·　适用于 iOS App「暖声书架」（Warmshelf）</p>
 
-  <p>暖声书架是一款本地电子书阅读和朗读 App。我们的原则很简单：<strong>你的书和阅读数据只属于你，留在你自己的设备上。</strong></p>
+  <p>暖声书架是一款本地电子书阅读和朗读 App。我们的原则很简单：<strong>你的书和阅读数据只属于你，保存在你自己的设备上。</strong>唯一的例外是你自己开启的「云端语音」：开启后，要朗读的文字会发送给阿里云合成语音。</p>
 
   <h2>我们不收集任何个人信息</h2>
   <ul>
     <li>不需要注册或登录，没有账号体系。</li>
     <li>不包含任何广告、数据统计、行为分析或追踪工具，不会跨 App 或网站追踪你。</li>
-    <li>我们没有自己的服务器，不会上传你的书籍、阅读记录或任何其他数据。</li>
+    <li>我们没有自己的服务器，收不到你的书籍、阅读记录、密钥或任何其他数据。</li>
   </ul>
 
   <h2>数据保存在你的设备上</h2>
   <p>你导入的书籍、阅读进度、书签、划线和笔记、听书设置，以及朗读时生成的语音缓存，都只保存在你设备上的 App 存储空间里。删除书籍或删除 App 后，这些数据会随之删除。如果你开启了 iCloud 设备备份，系统可能会按你的备份设置一并备份这些数据，这由 Apple 依据其隐私政策处理。</p>
 
+  <h2>云端语音（默认关闭）</h2>
+  <p>朗读默认在你的设备上合成。云端语音要你自己填写阿里云百炼的 API 密钥，并在 App 里同意以后才会启用。启用后：</p>
+  <ul>
+    <li><strong>发送什么</strong>：要合成的文字（一句一句发送）、所选音色和你的 API 密钥。听书、提前合成、批量合成和试听都会发送。不发送书名、阅读进度、书签、划线和笔记。</li>
+    <li><strong>发给谁</strong>：由你的设备直接发给阿里云百炼（服务器在中国北京），用它的 AI 模型合成语音，不经过我们。阿里云按它自己的规则处理和保存这些数据，见<a href="https://help.aliyun.com/zh/model-studio/privacy-notice">百炼的隐私说明</a>。</li>
+    <li><strong>隐私书库</strong>：隐私书库里的书默认不使用云端语音，除非你在设置里打开。</li>
+    <li><strong>密钥和费用</strong>：密钥保存在这台设备的系统钥匙串里，不同步到 iCloud，只用来向阿里云验证身份。费用由阿里云从你自己的账户里扣。</li>
+    <li><strong>停用</strong>：随时可以在云端语音设置里撤回同意或删除密钥，之后不再发送文字。已经合成的语音保存在你的设备上，可以在听书缓存里清除。</li>
+  </ul>
+
   <h2>什么时候会连接网络</h2>
-  <p>只有在你主动操作时，App 才会联网下载公开的资源文件：</p>
+  <p>除了上面的云端语音，只有在你主动操作时，App 才会联网下载公开的资源文件：</p>
   <ul>
     <li><strong>高清语音包</strong>：在听书设置里点按下载后，从 Hugging Face（huggingface.co）或其镜像站 hf-mirror.com 下载开源语音模型文件。</li>
     <li><strong>可选字体</strong>：选择宋体、楷体等字体时，通过 Apple 的系统字体服务下载。</li>
   </ul>
-  <p>这些下载只是获取公开文件，不会发送你的书籍内容或个人信息。与任何网络请求一样，对方服务器会看到你设备的 IP 地址等常规网络信息，这些信息由相应服务方按其各自的隐私政策处理。朗读语音全部在你的设备上本地合成。</p>
+  <p>这些下载只是获取公开文件，不会发送你的书籍内容或个人信息。与任何网络请求一样，对方服务器会看到你设备的 IP 地址等常规网络信息，这些信息由相应服务方按其各自的隐私政策处理。</p>
 
   <h2>面容 ID 与隐私书库</h2>
   <p>隐私书库使用 iOS 系统的面容 ID / 触控 ID 或设备密码进行验证。验证完全由系统完成，App 只会得到「验证成功或失败」的结果，无法获取你的面部、指纹等生物特征信息。</p>
@@ -59,10 +69,10 @@
   <p>如果你通过 TestFlight 参与测试，Apple 可能会收集崩溃报告、设备型号、系统版本等测试数据，以及你主动提交的截屏和反馈，并提供给开发者用于改进 App。这部分由 Apple 依据 TestFlight 的相关条款和隐私政策处理。</p>
 
   <h2>儿童隐私</h2>
-  <p>本 App 不收集任何人的个人信息，包括儿童。</p>
+  <p>我们不收集任何人的个人信息，包括儿童。</p>
 
   <h2>政策更新</h2>
-  <p>如果本政策有变化，我们会更新本页面并修改上方的生效日期。如果将来 App 的数据处理方式发生实质变化（例如增加需要联网的功能），会在本页说明。</p>
+  <p>如果本政策有变化，我们会更新本页面并修改上方的生效日期。如果将来 App 的数据处理方式发生实质变化（例如更换云端语音的服务商），会在本页说明，并在 App 里重新征求你的同意。</p>
 
   <h2>联系我们</h2>
   <p>开发者：BoZhou Wang<br>邮箱：<a href="mailto:bobzhou2002@gmail.com">bobzhou2002@gmail.com</a></p>
@@ -71,10 +81,11 @@
 
   <section class="en" lang="en">
     <h1>Warmshelf Privacy Policy</h1>
-    <p class="meta">Effective December 3, 2026 · Applies to the iOS app “暖声书架” (Warmshelf)</p>
-    <p><strong>Warmshelf does not collect any personal data.</strong> There is no account or sign-in, and the app contains no advertising, analytics or tracking. We do not run servers and never upload your books or reading data.</p>
-    <p>Your imported books, reading progress, bookmarks, highlights and notes, listening settings and generated speech cache are stored only on your device, and are removed when you delete the book or the app. If iCloud device backup is on, iOS may include them in your backup under Apple’s privacy policy.</p>
-    <p>The app connects to the internet only when you choose to download public resources: the optional high-quality voice model, from Hugging Face (huggingface.co) or its mirror hf-mirror.com, and optional fonts, through Apple’s system font service. These requests do not send your books or personal information; as with any network request, those servers can see standard network information such as your IP address. Speech is synthesized entirely on your device.</p>
+    <p class="meta">Effective December 29, 2026 · Applies to the iOS app “暖声书架” (Warmshelf)</p>
+    <p><strong>We do not collect any personal data.</strong> There is no account or sign-in, and the app contains no advertising, analytics or tracking. We do not run servers and never receive your books, reading data or API key. The one case in which book text leaves your device is Cloud Voices, which you turn on yourself.</p>
+    <p>Your imported books, reading progress, bookmarks, highlights and notes, listening settings and generated speech cache are stored on your device, and are removed when you delete the book or the app. If iCloud device backup is on, iOS may include them in your backup under Apple’s privacy policy.</p>
+    <p><strong>Cloud Voices (off by default).</strong> Speech is synthesized on your device unless you turn on Cloud Voices, which requires entering your own Alibaba Cloud Model Studio (Bailian) API key and giving consent in the app. While it is on, your device sends the text to be spoken, sentence by sentence, together with the selected voice and your API key, directly to Alibaba Cloud (servers in Beijing, China), where an AI model turns it into speech. This applies to listening, read-ahead, batch synthesis and voice previews. Book titles, reading progress, bookmarks, highlights and notes are not sent. Nothing passes through us. Alibaba Cloud processes and retains this data under its own terms; see its <a href="https://help.aliyun.com/zh/model-studio/privacy-notice">privacy notice</a> (in Chinese). Books in the Private Library do not use Cloud Voices unless you allow it in settings. Your key is kept in the device keychain and is not synced to iCloud; Alibaba Cloud charges your own account. You can withdraw consent or delete the key at any time in the Cloud Voices settings, after which no text is sent.</p>
+    <p>Apart from Cloud Voices, the app connects to the internet only when you choose to download public resources: the optional high-quality voice model, from Hugging Face (huggingface.co) or its mirror hf-mirror.com, and optional fonts, through Apple’s system font service. These requests do not send your books or personal information; as with any network request, those servers can see standard network information such as your IP address.</p>
     <p>The Private Library uses iOS Face ID / Touch ID or the device passcode. Authentication is handled by the system; the app only receives a success or failure result and never has access to biometric data.</p>
     <p>If you test the app through TestFlight, Apple may collect crash reports, device and OS information, and any screenshots or feedback you choose to submit, and share them with the developer, under Apple’s TestFlight terms and privacy policy.</p>
     <p>Contact: BoZhou Wang, <a href="mailto:bobzhou2002@gmail.com">bobzhou2002@gmail.com</a></p>
