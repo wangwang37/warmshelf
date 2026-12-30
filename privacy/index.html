@@ -25,9 +25,17 @@
   a { color: var(--accent); }
   hr { border: 0; border-top: 1px solid var(--rule); margin: 56px 0 8px; }
   .en h1 { font-size: 24px; }
+  .platforms { max-width: 680px; margin: 0 auto; padding: 24px 20px 0; display: flex; gap: 20px; }
+  .platforms [aria-current] { font-weight: 600; }
+  .platforms + main { padding-top: 28px; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--rule); }
+  th { color: var(--muted); font-size: 14px; font-weight: 500; }
+  td:first-child { width: 34%; }
 </style>
 </head>
 <body>
+<nav class="platforms" aria-label="选择平台"><span aria-current="page">iOS</span><a href="android/">安卓</a><a href="harmony/">鸿蒙</a></nav>
 <main>
   <h1>暖声书架 隐私政策</h1>
   <p class="meta">生效日期：2026 年 12 月 31 日　·　适用于 iOS App「暖声书架」（Warmshelf）</p>
